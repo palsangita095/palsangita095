@@ -187,10 +187,10 @@ jobs:
           publish_branch: output
 -->
 
-<br/>
+<!-- <br/> -->
 
 <!-- 🌸 FEATURED PROJECTS -->
-<h2 align="center">🚀 Featured Projects</h2>
+<!-- <h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
   <i>A collection of projects that showcase my learning and development journey.</i>
@@ -263,10 +263,10 @@ jobs:
   </a>
 </p>
 
-<br/>
+<br/> -->
 
 <!-- 🌸 CONNECT WITH ME -->
-<h2 align="center">💌 Let's Connect!</h2>
+<!-- <h2 align="center">💌 Let's Connect!</h2>
 
 <p align="center">
   <i>I'd love to connect, collaborate and create something amazing together.</i>
@@ -293,10 +293,10 @@ jobs:
   </a>
 </p>
 
-<br/>
+<br/> -->
 
 <!-- 🌸 SUPPORT -->
-<h2 align="center">💖 Support My Work</h2>
+<!-- <h2 align="center">💖 Support My Work</h2>
 
 <p align="center">
   If you like my work, consider giving my repositories a ⭐.
@@ -309,7 +309,7 @@ jobs:
   </a>
 </p>
 
-<br/>
+<br/> -->
 
 <!-- 🌸 FOOTER -->
 <p align="center">
@@ -321,7 +321,7 @@ jobs:
 </p>
 
 <p align="center">
-  <sub>© [YOUR_NAME] | Keep Coding. Keep Creating. Keep Growing. 🌷</sub>
+  <sub>© SANGITA PAL | Keep Coding. Keep Creating. Keep Growing. 🌷</sub>
 </p>
 
 <!-- 🌸 ========================================================= -->
