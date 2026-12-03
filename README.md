@@ -4,13 +4,13 @@
 <!-- 🌸 ========================================================= -->
 
 <!-- 🌷 RESPONSIVE LIGHT / DARK MODE BANNER -->
-<p align="center">
+<!-- <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20To%20My%20GitHub&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Turning%20Ideas%20Into%20Digital%20Experiences&descAlignY=58&descSize=16&animation=fadeIn">
     <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=220&section=header&text=Welcome%20To%20My%20GitHub&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Turning%20Ideas%20Into%20Digital%20Experiences&descAlignY=58&descSize=16&animation=fadeIn">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20To%20My%20GitHub&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Turning%20Ideas%20Into%20Digital%20Experiences&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="GitHub Profile Banner"/>
   </picture>
-</p>
+</p> -->
 
 <!-- 🌸 MAIN INTRODUCTION -->
 <h1 align="center">
@@ -137,7 +137,7 @@
 <br/>
 
 <!-- 🌸 CONTRIBUTION SNAKE -->
-<h2 align="center">🐍 My Contribution Snake</h2>
+<!-- <h2 align="center">🐍 My Contribution Snake</h2>
 
 <p align="center">
   <i>Every contribution tells a story of consistency and growth!</i>
@@ -145,7 +145,7 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/palsangita095/palsangita095/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation"/>
-</p>
+</p> -->
 
 <!--
   IMPORTANT: Add this GitHub Action workflow to:
