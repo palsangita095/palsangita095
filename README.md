@@ -13,22 +13,22 @@
 </p> -->
 
 <!-- 🌸 MAIN INTRODUCTION -->
-<!-- <h1 align="center">
+ <h1 align="center">
   Hey there, I'm <a href="https://github.com/palsangita095">SANGITA PAL</a> 👋
 </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Passionate+MERN+Stack+Developer+%F0%9F%8C%B8;Frontend+Developer+%F0%9F%92%BB;Building+Modern+Web+Experiences+%E2%9C%A8;Always+Learning%2C+Always+Growing+%F0%9F%9A%80" alt="Typing SVG"/>
-</p> -->
+</p> 
 
-<!-- <p align="center">
+ <p align="center">
   <img src="https://img.shields.io/badge/Open%20To-Opportunities-EF93C4?style=for-the-badge&logo=handshake&logoColor=white"/>
   <img src="https://img.shields.io/badge/Passion-Web%20Development-FF69B4?style=for-the-badge&logo=code&logoColor=white"/>
   <img src="https://img.shields.io/badge/Location-[YOUR_LOCATION]-F8BBD0?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-</p> -->
+</p> 
 
 <!-- 🌷 GITHUB PROFILE BADGES -->
-<!-- <p align="center">
+ <p align="center">
   <a href="https://github.com/palsangita095?tab=followers">
     <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1C1C1C&logo=github&logoColor=white" alt="GitHub Followers"/>
   </a>
@@ -38,10 +38,10 @@
   <img src="https://komarev.com/ghpvc/?username=palsangita095&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile Views"/>
 </p>
 
-<br/> -->
+<br/> 
 
 <!-- 🌸 ABOUT ME SECTION -->
-<!-- <h2 align="center">🌷 About Me</h2>
+ <h2 align="center">🌷 About Me</h2>
 
 <table align="center" border="0" width="100%">
 <tr>
@@ -62,7 +62,7 @@
 
 > "Dream big, code smart, stay curious, and never stop growing."
 
-<!-- </td>
+ </td>
 
 <td width="35%" align="center" valign="middle">
 
@@ -72,16 +72,16 @@
 
 **SANGITA PAL**
 
-<!-- <sub>Developer | Creator | Lifelong Learner</sub>
+ <sub>Developer | Creator | Lifelong Learner</sub>
 
 </td>
 </tr>
 </table>
 
-<br/> -->
+<br/> 
 
 <!-- 🌸 TECH STACK -->
-<!-- <h2 align="center">💻 Tech Stack & Tools</h2>
+ <h2 align="center">💻 Tech Stack & Tools</h2>
 
 <p align="center">
   <i>Technologies I use to transform ideas into reality.</i>
@@ -94,30 +94,30 @@
 </p>
 ### ⚙️ Backend Development
 
-<!-- <p align="center">
+ <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,firebase,supabase&theme=light" />
 </p> 
 
 ### 🛠️ Tools & Platforms
 
-<!-- <p align="center">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma,vercel,netlify&theme=light" />
 </p>
 
 <br/> 
 
 <!-- 🌸 GITHUB STATISTICS -->
-<!-- <h2 align="center">📊 GitHub Analytics</h2>
+ <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
   <i>My coding journey, contributions and development activity.</i>
 </p>
 
 <!-- GitHub Stats -->
-<!-- <p align="center">
+ <!-- <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=palsangita095&show_icons=true&hide_border=true&bg_color=00000000&title_color=EF93C4&icon_color=FF69B4&text_color=808080&ring_color=F8BBD0&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=palsangita095&layout=compact&hide_border=true&bg_color=00000000&title_color=EF93C4&text_color=808080&langs_count=8" alt="Top Languages"/>
-</p> --> -->
+</p> -->
 
 <!-- GitHub Streak -->
 <!-- <h3 align="center">🔥 Contribution Streak</h3>
@@ -127,7 +127,7 @@
 </p> -->
 
 <!-- GitHub Activity Graph -->
-<!-- <h3 align="center">🌸 Contribution Activity</h3>
+ <!--<h3 align="center">🌸 Contribution Activity</h3>
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" alt="GitHub Activity Graph"/>
@@ -136,7 +136,7 @@
 <br/> -->
 
 <!-- 🌸 CONTRIBUTION SNAKE -->
-<!-- <h2 align="center">🐍 My Contribution Snake</h2>
+ <!-- <h2 align="center">🐍 My Contribution Snake</h2>
 
 <p align="center">
   <i>Every contribution tells a story of consistency and growth!</i>
